@@ -23,3 +23,7 @@ tmux/plugins
 tmux/gitmux
 cagent
 gh
+rex/ssh_config
+opencode
+tuios
+nushell
