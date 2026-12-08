@@ -1,7 +1,7 @@
 rex.mode("copy", { exclusive = true })
 rex.bind("ctrl+v", "client.mode.enter", { name = "copy" })
 rex.bind("ctrl+s>v", "pane.copy_mode.enter")
-
+rex.bind("copy/space", "pane.copy_mode.select", { mode = "char" })
 rex.action({
 	name = "copy_and_exit",
 	title = "Copy and Exit",
