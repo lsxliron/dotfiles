@@ -24,8 +24,7 @@ rex.action({
 	title = "Clear Terminal Buffer",
 	run = function(ctx, _args)
 		if not is_vim(ctx) then
-			rex.block.call("com.superlogical.terminal", "reset", {})
-			rex.block.call("com.superlogical.terminal", "write", { data = string.char(12) })
+			rex.block.call("com.superlogical.terminal", "clear", {})
 		end
 	end,
 })
