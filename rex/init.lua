@@ -14,6 +14,9 @@ rex.bind("ctrl+s>b", "pane.go_to")
 -- Toggle sidebar
 rex.bind("ctrl+s>e", "client.sidebar.toggle")
 
+-- Text search (Find…)
+rex.bind("ctrl+s>/", "client.find.open")
+
 -- Zoom mode
 rex.bind("ctrl+s>z", "pane.zoom")
 
