@@ -14,3 +14,4 @@ rex.action({
 rex.bind("copy/y", "copy_and_exit")
 rex.bind("copy/enter", "copy_and_exit")
 rex.bind("copy/escape", "pane.copy_mode.exit")
+rex.bind("copy/ctrl+c", "pane.copy_mode.exit")
